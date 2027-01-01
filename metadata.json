@@ -1,0 +1,6 @@
+{
+  "name": "Rail Rush Adventure",
+  "description": "A vibrant 3D endless runner on colorful railway tracks with trains, power-ups, mystery boxes, unlockable characters, hoverboards, daily missions, and responsive touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
